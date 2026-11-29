@@ -14,7 +14,7 @@ Primary statutes, regulations, agency publications, case law, and standard-form 
 - **IRS Publication 15-A** — Employer's Supplemental Tax Guide (independent-contractor-vs-employee common-law test, three-category framework). https://www.irs.gov/pub/irs-pdf/p15a.pdf
 - **IRS Form SS-8** — Determination of Worker Status for Purposes of Federal Employment Taxes and Income Tax Withholding. https://www.irs.gov/forms-pubs/about-form-ss-8
 - **Section 530 of the Revenue Act of 1978** (uncodified) — safe harbour for consistent historical treatment of workers as non-employees. Narrow eligibility.
-- **IRS Announcement 2011-64 and subsequent guidance** — Voluntary Classification Settlement Program (VCSP). <!-- needs-research: verify current VCSP eligibility and payment-computation terms before recommending to a client. -->
+- **IRS Announcement 2011-64 and subsequent guidance** — Voluntary Classification Settlement Program (VCSP). Program remains active; applications filed on **Form 8952** (instructions last revised November 2025). Eligibility turns on consistent historical non-employee treatment, filing of all required Forms 1099 for the preceding three years, and no current IRS / DOL / state employment-tax audit on worker classification.
 - **Rev. Proc. 2004-56** — partial-mitigation procedure for employer reclassification tax relief.
 
 ### Fair Labor Standards Act (FLSA) and Department of Labor
@@ -26,7 +26,7 @@ Primary statutes, regulations, agency publications, case law, and standard-form 
   - **§ 216(e)** — civil money penalties for repeated or willful violations.
   - **§ 255(a)** — 2-year statute of limitations; 3-year for willful violations.
 - **29 C.F.R. Part 541** — DOL regulations on white-collar exemptions (executive, administrative, professional, computer, outside sales); salary-basis test at § 541.602. https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-541
-- **29 C.F.R. Part 795** — DOL regulations on independent-contractor classification under the FLSA. <!-- needs-research: Part 795 was rewritten by the DOL's 2024 final rule restoring a totality-of-circumstances economic-realities test; verify operative-rule text and litigation status. -->
+- **29 C.F.R. Part 795** — DOL regulations on independent-contractor classification under the FLSA. The DOL's 2024 final rule (effective March 11, 2024) restored a totality-of-the-circumstances economic-realities test and remains the regulation on the books; industry challenges are stayed pending agency reconsideration. In May 2025 DOL announced it would not apply the 2024 rule in current enforcement and would rely on Fact Sheet #13 and Opinion Letter FLSA 2019-6; on February 27, 2026 DOL published a Notice of Proposed Rulemaking proposing to rescind the 2024 Rule and replace it with analysis resembling the 2021 Rule. The 2024 Rule remains applicable in private FLSA litigation until formally rescinded.
 - **DOL Wage and Hour Division — Fact Sheet #13** on employment relationship under the FLSA. https://www.dol.gov/agencies/whd/fact-sheets/13-flsa-employment-relationship
 - **DOL opinion letters** — advisory guidance on specific FLSA questions. https://www.dol.gov/agencies/whd/opinion-letters
 
@@ -38,7 +38,7 @@ Primary statutes, regulations, agency publications, case law, and standard-form 
 - **Americans with Disabilities Act (ADA)** — 42 U.S.C. § 12101 et seq.; § 12112(d) medical inquiry and exam rules; **ADA Amendments Act of 2008 (ADAAA)**. https://www.law.cornell.edu/uscode/text/42/chapter-126
 - **Age Discrimination in Employment Act (ADEA)** — 29 U.S.C. § 621 et seq.; § 626(f) OWBPA waiver formalities; 29 C.F.R. Part 1625 regulations. https://www.law.cornell.edu/uscode/text/29/chapter-14
 - **Pregnancy Discrimination Act (PDA)** — 42 U.S.C. § 2000e(k).
-- **Pregnant Workers Fairness Act (PWFA)** — Pub. L. No. 117-328, codified at 42 U.S.C. § 2000gg et seq., effective June 27, 2023; 29 C.F.R. Part 1636 regulations. <!-- needs-research: verify the current operative text of 29 C.F.R. Part 1636 after any 2025–2026 rulemaking or litigation. -->
+- **Pregnant Workers Fairness Act (PWFA)** — Pub. L. No. 117-328, codified at 42 U.S.C. § 2000gg et seq., effective June 27, 2023; 29 C.F.R. Part 1636 regulations (EEOC final rule effective June 18, 2024). The Western District of Louisiana vacated the rule's elective-abortion-accommodation provisions in *Louisiana v. EEOC* on May 21, 2025; the remainder of the rule continues in force, and the EEOC is proceeding with a narrower rewrite expected in 2026 while enforcement of other accommodation categories continues apace.
 - **Providing Urgent Maternal Protections for Nursing Mothers Act (PUMP Act)** — 29 U.S.C. § 218d.
 - **Equal Pay Act (EPA)** — 29 U.S.C. § 206(d).
 - **Genetic Information Nondiscrimination Act (GINA)** — 42 U.S.C. § 2000ff et seq.
@@ -95,14 +95,14 @@ Primary statutes, regulations, agency publications, case law, and standard-form 
 
 ### New York
 
-- **NY Lab. Law § 191** — pay-frequency requirements (manual-worker weekly pay). *Vega v. CM & Associates Construction Management, LLC*, 175 A.D.3d 1144 (1st Dep't 2019) private right of action; <!-- needs-research: track NY Court of Appeals treatment and NY State legislative response. -->
+- **NY Lab. Law § 191** — pay-frequency requirements (manual-worker weekly pay). *Vega v. CM & Associates Construction Management, LLC*, 175 A.D.3d 1144 (1st Dep't 2019), recognised a private right of action with liquidated damages; the Second Department split from the First in *Grant v. Global Aircraft Dispatch, Inc.*, 2024 NY Slip Op 00183 (2d Dep't Jan. 17, 2024), holding that § 198(1-a) does not reach late-but-fully-paid wages. Court of Appeals resolution is pending; Governor Hochul has proposed legislative amendments to cap liquidated damages for pay-frequency claims.
 - **NY Lab. Law § 194-a** — salary-history ban.
 - **NY Lab. Law § 194-b** — pay-transparency in job postings (effective September 17, 2023).
 - **NY Lab. Law § 195** — Wage Theft Prevention Act notice and wage-statement requirements.
 - **NY Lab. Law § 196-b** — statewide paid sick leave.
 - **NY Lab. Law § 201-g** — annual sexual-harassment-prevention training requirement.
 - **NY Lab. Law § 652** — minimum wage with regional differentials.
-- **12 NYCRR § 142-2.14** — state salary thresholds for executive and administrative exemption with NYC / Nassau / Suffolk / Westchester differentials. <!-- needs-research: current-year regional thresholds. -->
+- **12 NYCRR § 142-2.14** — state salary thresholds for executive and administrative exemption with NYC / Nassau / Suffolk / Westchester differentials. For 2026: $1,275/week ($66,300/year) in NYC / Nassau / Suffolk / Westchester; $1,199.10/week ($62,353.20/year) in the rest of the state.
 - **NY Workers' Comp. Law § 200 et seq.** — Paid Family Leave.
 - **NY Exec. Law § 296** — Human Rights Law (statewide, all employers after 2019 amendments).
 - **NY Gen. Oblig. Law § 5-336** — confidentiality clauses in discrimination settlements.
@@ -118,7 +118,7 @@ Primary statutes, regulations, agency publications, case law, and standard-form 
 
 - **820 ILCS 55/12** — Employee Background Fairness Act (individualised assessment for criminal history).
 - **820 ILCS 75** — Illinois Job Opportunities for Qualified Applicants Act (ban-the-box).
-- **820 ILCS 90** — Illinois Freedom to Work Act (non-compete thresholds, non-solicit thresholds, notice and consideration requirements). <!-- needs-research: current-year indexed thresholds under 820 ILCS 90/10 and 90/15. -->
+- **820 ILCS 90** — Illinois Freedom to Work Act (non-compete thresholds, non-solicit thresholds, notice and consideration requirements). For 2026: non-compete void for employees earning $75,000 or less; non-solicit void for employees earning $45,000 or less. The statute steps both thresholds up on a fixed schedule — $80,000 / $47,500 effective January 1, 2027.
 - **820 ILCS 96** — Illinois Workplace Transparency Act (2019; mandatory-arbitration limits on harassment claims).
 - **820 ILCS 112** — Illinois Equal Pay Act (as amended by HB 3129, effective January 1, 2025: pay-transparency; Equal Pay Registration Certificate).
 - **820 ILCS 115** — Illinois Wage Payment and Collection Act.
@@ -127,7 +127,7 @@ Primary statutes, regulations, agency publications, case law, and standard-form 
 - **820 ILCS 180** — Victims' Economic Security and Safety Act (VESSA).
 - **820 ILCS 192** — Illinois Paid Leave for All Workers Act (effective January 1, 2024).
 - **775 ILCS 5** — Illinois Human Rights Act.
-- **740 ILCS 14** — Biometric Information Privacy Act (BIPA). **$1,000 negligent / $5,000 intentional per-violation damages**; private right of action; per-collection accrual per *Cothron v. White Castle System, Inc.*, 2023 IL 128004. <!-- needs-research: verify current damages framework after any 2025–2026 amendments following industry lobbying. -->
+- **740 ILCS 14** — Biometric Information Privacy Act (BIPA). **$1,000 negligent / $5,000 intentional damages**; private right of action; per-collection accrual recognised in *Cothron v. White Castle System, Inc.*, 2023 IL 128004, but limited by SB 2979 / Public Act 103-0769 (effective August 2, 2024), which amended 740 ILCS 14/20 to provide that repeated collections or disclosures of the same biometric from the same person by the same entity constitute a single violation (one $1,000 / $5,000 recovery per person rather than per scan). The Seventh Circuit held the 2024 amendment retroactive to pending cases in 2026.
 - **Chicago Mun. Code § 1-25** — Chicago Fair Workweek Ordinance.
 - **Chicago Mun. Code § 6-140** — Chicago Paid Leave and Paid Sick and Safe Leave Ordinance (effective July 1, 2024).
 
@@ -137,29 +137,29 @@ Primary statutes, regulations, agency publications, case law, and standard-form 
 - **RCW 49.44.210** — mandatory-arbitration restriction for discrimination and harassment claims.
 - **RCW 49.46** — Minimum Wage Act.
 - **RCW 49.46.200** — Washington paid sick leave.
-- **RCW 49.46.210** — exempt salary-basis multiplier (phased increase to 2.5× state minimum wage for large employers by 2028). <!-- needs-research: current-year threshold by employer size. -->
+- **RCW 49.46.210** — exempt salary-basis multiplier (phased increase to 2.5× state minimum wage for all employers by 2028). Effective January 1, 2026 the multiplier is 2.25× state minimum wage for every employer size — the prior small-employer / large-employer differential ended — yielding a $1,541.70/week ($80,168.40/year) exempt floor.
 - **RCW 49.58** — Washington Equal Pay and Opportunities Act; § 110 pay-transparency and benefits disclosure (SB 5761, effective January 1, 2023).
 - **RCW 49.60** — Washington Law Against Discrimination (WLAD).
-- **RCW 49.62** — non-compete enforceability framework with earnings threshold. https://app.leg.wa.gov/RCW/default.aspx?cite=49.62  <!-- needs-research: current-year RCW 49.62.020 earnings threshold indexed to CPI. -->
+- **RCW 49.62** — non-compete enforceability framework with earnings threshold indexed to CPI-W under RCW 49.62.040. https://app.leg.wa.gov/RCW/default.aspx?cite=49.62 For 2026 the employee threshold under RCW 49.62.020 is $126,858.83, and the independent-contractor threshold under RCW 49.62.030 is $317,147.09.
 - **RCW 49.94** — Washington Fair Chance Act.
 - **RCW 50A** — Washington Paid Family and Medical Leave.
 - **RCW 19.375** — Washington biometric statute (commercial scope).
-- **RCW 19.373** — Washington My Health My Data Act. <!-- needs-research: verify current employer-facing scope. -->
+- **RCW 19.373** — Washington My Health My Data Act. RCW 19.373.010(7) excludes "an individual acting in an employment context" from the definition of "consumer," so the Act's employee-facing reach is narrow; workforce health data collected in the employment context is generally outside its scope.
 - **Seattle Mun. Code § 14.16** — Seattle Paid Sick and Safe Time Ordinance.
 - **Seattle Mun. Code § 14.17** — Seattle Fair Chance Employment Ordinance.
 - **Seattle Mun. Code § 14.20** — Seattle Wage Theft Ordinance.
 
 ### Colorado
 
-- **C.R.S. § 8-2-113** — Colorado non-compete framework (as amended by HB 22-1317, effective August 10, 2022); highly-compensated-worker and trade-secret-protection thresholds. <!-- needs-research: current-year indexed thresholds. -->
+- **C.R.S. § 8-2-113** — Colorado non-compete framework (as amended by HB 22-1317, effective August 10, 2022); highly-compensated-worker and trade-secret-protection thresholds set annually by CDLE in the PAY CALC Order (7 CCR 1103-14). For 2026: highly-compensated-worker threshold $130,014; customer-non-solicitation threshold $78,008.40 (60% of the highly-compensated amount).
 - **C.R.S. § 8-2-130** — Colorado Chance to Compete Act.
 - **C.R.S. § 8-4-101 et seq.** — Colorado Wage Act.
 - **C.R.S. § 8-5-201 et seq.** — Colorado Equal Pay for Equal Work Act (expanded by SB 23-105, effective 2024; pay-range disclosure, promotion-opportunity disclosure).
 - **C.R.S. § 8-13.3-401 et seq.** — Colorado Healthy Families and Workplaces Act (HFWA).
 - **C.R.S. § 24-34-401 et seq.** — Colorado Anti-Discrimination Act, as amended by the POWR Act (HB 23-1075).
 - **Colorado FAMLI — Family and Medical Leave Insurance Act (SB 20-205).** Benefits available since January 1, 2024.
-- **Colorado AI Act — SB 24-205 (2024)**, effective February 1, 2026 (high-risk AI employment-decision systems). <!-- needs-research: track implementing regulations and amendments. -->
-- **COMPS Order 39** — Colorado Overtime and Minimum Pay Standards Order. <!-- needs-research: current salary-basis threshold and daily-overtime provisions. -->
+- **Colorado AI Act — SB 24-205 (2024)**, originally effective February 1, 2026, pushed to June 30, 2026 by SB25B-004 (signed August 28, 2025) to allow substantive amendments during the 2026 regular session; Colorado AG rulemaking is proceeding on the amended timeline.
+- **COMPS Order #40** — Colorado Overtime and Minimum Pay Standards Order (effective February 1, 2026). 2026 salary-basis threshold: $1,111.23/week ($57,784/year). Daily overtime at 1.5× the regular rate for hours over 12 in a workday or 12 consecutive hours (COMPS Order #40, Rule 4.1.1).
 - **C.R.S. § 8-70-115** — unemployment-insurance classification.
 - **Colorado Privacy Act — C.R.S. § 6-1-1301 et seq.** — biometric handling (commercial scope).
 

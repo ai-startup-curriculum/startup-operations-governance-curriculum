@@ -91,11 +91,11 @@ New York applies a common-law test analogous to the IRS test for state unemploym
 
 ### Wage-and-hour
 
-- **NY Lab. Law § 191** — weekly wage-payment requirement for "manual workers" (a category the New York courts and Department of Labor have interpreted broadly). Failure to pay weekly creates a private right of action with liquidated damages equal to 100% of the untimely-paid wages (*Vega v. CM & Associates Construction Management, LLC*, 175 A.D.3d 1144 (1st Dep't 2019)). Many employers pay bi-weekly and face material back-liability exposure. <!-- needs-research: track the current status of NY State legislative efforts and New York Court of Appeals treatment of the Vega private right of action for § 191 violations. -->
+- **NY Lab. Law § 191** — weekly wage-payment requirement for "manual workers" (a category the New York courts and Department of Labor have interpreted broadly). The First Department in *Vega v. CM & Associates Construction Management, LLC*, 175 A.D.3d 1144 (1st Dep't 2019), recognised a private right of action with liquidated damages equal to 100% of the untimely-paid wages; the Second Department created a departmental split by holding to the contrary in *Grant v. Global Aircraft Dispatch, Inc.*, 2024 NY Slip Op 00183 (2d Dep't Jan. 17, 2024), concluding that § 198(1-a) does not reach timely-payment claims where the correct amount of wages was ultimately paid. The split remains pending Court of Appeals or legislative resolution; many employers pay bi-weekly and face continuing back-liability exposure.
 - **NY Lab. Law § 195** — wage-statement and wage-notice requirements (Wage Theft Prevention Act). Penalties for non-compliance.
 - **NY Lab. Law § 652** — state minimum wage, with higher rates in NYC / Nassau / Suffolk / Westchester.
 - **NY Lab. Law § 162** — meal-period requirements (30-minute meal period for shifts over 6 hours; specific timing rules).
-- **12 NYCRR § 142-2.14 salary threshold for exemption** — the state has higher salary-basis thresholds than the federal floor for executive and administrative exemptions, with a NYC / Nassau / Suffolk / Westchester differential. <!-- needs-research: current-year NY State salary thresholds by region. -->
+- **12 NYCRR § 142-2.14 salary threshold for exemption** — the state has higher salary-basis thresholds than the federal floor for executive and administrative exemptions, with a NYC / Nassau / Suffolk / Westchester differential. For 2026, the NYC / Nassau / Suffolk / Westchester threshold is $1,275 per week ($66,300 per year) and the rest-of-state threshold is $1,199.10 per week ($62,353.20 per year); the professional exemption has no state salary floor and defaults to the federal FLSA threshold.
 
 ### Paid leave
 
@@ -107,7 +107,7 @@ New York applies a common-law test analogous to the IRS test for state unemploym
 
 ### Non-competes
 
-New York State non-compete legislation passed in 2023 (S.3100A) was vetoed by Governor Hochul citing carve-out concerns. Narrower proposals have been introduced. See chapter 06. <!-- needs-research: verify the current status of New York non-compete legislation and any legislative or gubernatorial action after 2024. -->
+New York State non-compete legislation passed in 2023 (S.3100A) was vetoed by Governor Hochul citing the absence of an income threshold. Narrower bills with high-earner income thresholds have been introduced in each subsequent session — S.4641 in 2025 and S.9759 in 2026, both passing the Senate but dying in the Assembly — so as of late 2026 no New York non-compete ban is law. See chapter 06.
 
 ### Pay transparency and salary history
 
@@ -176,7 +176,7 @@ Illinois applies an ABC test for wage-payment (820 ILCS 115/2) and workers'-comp
 
 ### Biometrics — BIPA
 
-**Illinois Biometric Information Privacy Act — 740 ILCS 14.** The single most-consequential state biometric-privacy statute in the US. Requires **written informed consent** before collection of biometric identifiers or biometric information (fingerprints, faceprints, voiceprints, retina scans, hand-geometry), a written retention-and-destruction policy, prohibition on sale, and specific disclosure limits. Private right of action with statutory damages of $1,000 per negligent violation and $5,000 per intentional or reckless violation, plus attorneys' fees. In *Cothron v. White Castle System, Inc.*, 2023 IL 128004 (Ill. Feb. 17, 2023), the Illinois Supreme Court held that a separate BIPA claim accrues each time a biometric is collected or disclosed — driving the per-violation damages into the hundreds of millions in some cases. **HR-adjacent BIPA exposure** includes any time-and-attendance system using fingerprint punch-in, any facility-access system using facial recognition, or any identity-verification tool using biometric matching. Any Illinois-employee-facing biometric touchpoint requires a BIPA compliance workstream. <!-- needs-research: verify the current damages framework and any 2025–2026 amendments to BIPA following industry lobbying to cap or modify the per-violation damages. -->
+**Illinois Biometric Information Privacy Act — 740 ILCS 14.** The single most-consequential state biometric-privacy statute in the US. Requires **written informed consent** before collection of biometric identifiers or biometric information (fingerprints, faceprints, voiceprints, retina scans, hand-geometry), a written retention-and-destruction policy, prohibition on sale, and specific disclosure limits. Private right of action with statutory damages of $1,000 per negligent violation and $5,000 per intentional or reckless violation, plus attorneys' fees. In *Cothron v. White Castle System, Inc.*, 2023 IL 128004 (Ill. Feb. 17, 2023), the Illinois Supreme Court held that a separate BIPA claim accrues each time a biometric is collected or disclosed — a holding that drove some class-action damages models into the hundreds of millions. The Illinois Legislature responded with SB 2979 (Public Act 103-0769), effective August 2, 2024, which amended 740 ILCS 14/20 to provide that repeated collections or disclosures of the same biometric from the same person by the same entity constitute a single violation for damages purposes (one $1,000 / $5,000 recovery per person rather than per scan); the Seventh Circuit held the amendment procedural and retroactive to pending cases in 2026. **HR-adjacent BIPA exposure** includes any time-and-attendance system using fingerprint punch-in, any facility-access system using facial recognition, or any identity-verification tool using biometric matching. Any Illinois-employee-facing biometric touchpoint still requires a BIPA compliance workstream.
 
 ### Arbitration
 
@@ -193,7 +193,7 @@ Washington applies a modified common-law test with statutory factor lists for wa
 ### Wage-and-hour
 
 - **RCW 49.46** — Minimum Wage Act; state minimum wage is materially above the federal floor. Seattle and SeaTac have local minimum-wage ordinances above the state rate.
-- **RCW 49.46.210 salary basis for exemption** — Washington's exempt salary-basis threshold is calculated as a multiplier of state minimum wage (2.5× for large employers by 2028, phased in). This exceeds the federal $58,656 floor materially at Washington's minimum wage. <!-- needs-research: current-year Washington exempt salary-basis threshold by employer size. -->
+- **RCW 49.46.210 salary basis for exemption** — Washington's exempt salary-basis threshold is calculated as a multiplier of state minimum wage, phasing to 2.5× for all employers by 2028. Effective January 1, 2026, the threshold is 2.25× state minimum wage for employers of every size — the prior small-employer / large-employer differential ended — producing a $1,541.70 weekly ($80,168.40 annual) floor that materially exceeds the federal threshold.
 - **Seattle Wage Theft Ordinance — SMC 14.20** — payroll penalties for late or unpaid wages.
 
 ### Paid leave
@@ -204,7 +204,7 @@ Washington applies a modified common-law test with statutory factor lists for wa
 
 ### Non-competes
 
-**RCW 49.62** (effective January 1, 2020). Post-employment non-competes enforceable only above an annual-earnings threshold (indexed), with disclosure and duration limits. See chapter 06. <!-- needs-research: current-year Washington earnings threshold under RCW 49.62.020, indexed to the consumer price index. -->
+**RCW 49.62** (effective January 1, 2020). Post-employment non-competes enforceable only above an annual-earnings threshold (indexed to CPI-W by L&I under RCW 49.62.040), with disclosure and duration limits. For 2026 the employee threshold under RCW 49.62.020 is $126,858.83 and the independent-contractor threshold under RCW 49.62.030 is $317,147.09. See chapter 06.
 
 ### Pay transparency and salary history
 
@@ -221,7 +221,7 @@ Washington applies a modified common-law test with statutory factor lists for wa
 
 ### Biometrics
 
-**RCW 19.375** — Washington's biometric statute. Regulates commercial (not employer) use of biometric identifiers; consent requirement narrower than BIPA. HR-adjacent employer biometric use is not subject to the same private-right-of-action exposure as in Illinois, but general privacy-tort and CCPA-analog developments (see the Washington My Health My Data Act) are increasing scrutiny. <!-- needs-research: verify the current status of Washington's My Health My Data Act (RCW 19.373) and any employer-facing implications. -->
+**RCW 19.375** — Washington's biometric statute. Regulates commercial (not employer) use of biometric identifiers; consent requirement narrower than BIPA. HR-adjacent employer biometric use is not subject to the same private-right-of-action exposure as in Illinois. The Washington My Health My Data Act (RCW 19.373) expressly excludes "an individual acting in an employment context" from the definition of "consumer" at RCW 19.373.010(7), so employer collection of workforce health data is largely outside its scope — though the Act still reaches the same employer's consumer-facing health-data processing, and general privacy-tort developments continue to raise HR-adjacent scrutiny.
 
 ### Arbitration
 
@@ -237,7 +237,7 @@ Colorado applies a modified common-law test for unemployment-insurance (C.R.S. �
 
 ### Wage-and-hour
 
-- **Colorado Overtime and Minimum Pay Standards Order (COMPS Order 39)** — state overtime rules, meal-and-rest-break requirements, salary-basis threshold for exemption. State salary-basis threshold above the federal floor. <!-- needs-research: current COMPS Order salary-basis threshold and daily-overtime provisions. -->
+- **Colorado Overtime and Minimum Pay Standards Order (COMPS Order #40, effective February 1, 2026)** — state overtime rules, meal-and-rest-break requirements, salary-basis threshold for exemption. The 2026 salary-basis floor is $1,111.23 per week ($57,784.00 per year), above the federal floor. Daily-overtime applies at 1.5× the regular rate for hours worked over 12 in a workday or 12 consecutive hours, in addition to the 40-hour weekly rule (COMPS Order #40, Rule 4.1.1).
 - **Colorado minimum wage** — indexed annually; Denver has a higher local minimum wage.
 
 ### Paid leave
@@ -268,7 +268,7 @@ Colorado Privacy Act (C.R.S. § 6-1-1301 et seq.) covers commercial biometric ha
 
 ### AI-driven hiring tools
 
-**Colorado AI Act — SB 24-205 (2024, effective February 1, 2026).** Regulates "high-risk artificial intelligence systems" including those used in employment decisions. Imposes documentation, disclosure, and impact-assessment obligations on developers and deployers of covered systems. First state omnibus AI act with employment-decision scope. <!-- needs-research: track the current status of Colorado AI Act implementation, amendments, and enforcement rules from the Colorado AG's office. -->
+**Colorado AI Act — SB 24-205 (2024).** Regulates "high-risk artificial intelligence systems" including those used in employment decisions. Imposes documentation, disclosure, and impact-assessment obligations on developers and deployers of covered systems. First state omnibus AI act with employment-decision scope. SB25B-004 (signed August 28, 2025, during Colorado's special session) pushed the operative date from February 1, 2026 to June 30, 2026 to allow further substantive amendment during the 2026 regular session; Colorado AG implementing rulemaking under C.R.S. § 6-1-1707 has been proceeding on the amended timeline.
 
 ## The highest-common-denominator vs. per-state operating-policy decision
 
