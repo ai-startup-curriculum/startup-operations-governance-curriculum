@@ -34,7 +34,7 @@ Primary statutes, regulations, model clauses, agency guidance, standard-setting 
   - **CPPA regulations** — California Privacy Protection Agency final regulations. https://cppa.ca.gov/regulations/
 - **State comprehensive privacy statutes.** Colorado Privacy Act (Colo. Rev. Stat. § 6-1-1301 et seq.); Virginia Consumer Data Protection Act (Va. Code § 59.1-575 et seq.); Connecticut Data Privacy Act (Conn. Pub. Act 22-15); Utah Consumer Privacy Act (Utah Code § 13-61-101 et seq.). Full state-by-state map: [mod-110](../mod-110-privacy-data-governance-and-sector-compliance/).
 - **HIPAA Business Associate Agreement.** 45 C.F.R. §§ 164.502(e) and 164.504(e). Required-content list for the BAA, which supplements the general DPA when the Service processes PHI. HHS BAA sample: https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html
-- **Shared Assessments SIG (Standardized Information Gathering).** Industry-standard third-party-security questionnaire — SIG, SIG Lite, SIG Core. https://sharedassessments.org/sig/ <!-- needs-research: confirm current SIG release year and the SIG-Core-vs-SIG-Lite coverage differential before quoting a specific module count. -->
+- **Shared Assessments SIG (Standardized Information Gathering).** Industry-standard third-party-security questionnaire — SIG Lite, SIG Core, and SIG Detail. https://sharedassessments.org/sig/ The 2025 release added AI-governance content keyed to ISO/IEC 42001 and refreshed privacy and operational-resilience coverage; refresh before quoting the current module count, as the SIG is re-issued annually.
 - **AICPA SOC 2** — Trust Services Criteria and the SOC 2 Type I / Type II attestation. https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2 Type II covers operating effectiveness over a defined period (typically 12 months); Type I is point-in-time design and is materially weaker.
 - **ISO/IEC 27001:2022** — Information Security Management Systems. https://www.iso.org/standard/27001
 
@@ -45,14 +45,14 @@ Primary statutes, regulations, model clauses, agency guidance, standard-setting 
   - **Chapter III (Articles 6–49)** — high-risk AI systems.
   - **Chapter V (Articles 51–55)** — general-purpose AI models (GPAI) and GPAI with systemic risk; the GPAI addendum pattern in chapter 06 tracks these obligations.
   - **Chapter IV (Article 50)** — transparency obligations for providers and deployers of certain AI systems.
-  - <!-- needs-research: confirm the current effective-date phasing (prohibited-practices provisions, GPAI provisions, high-risk-system provisions) and any delegated or implementing acts adopted after initial publication. -->
+  - **Phasing.** Entered into force 1 August 2024; Article 5 prohibitions and Article 4 AI-literacy obligation applied from 2 February 2025; GPAI obligations, governance, and penalties applied from 2 August 2025 (with GPAI models placed on the market before that date given until 2 August 2027 to comply); the general application date is 2 August 2026, with the Annex III high-risk schedule deferred into late 2027 and the Annex I embedded-high-risk schedule into 2028 by the Commission's 2025–2026 Digital Omnibus simplification package. Commission guidelines on Article 5 prohibited practices were published 4 February 2025 and the first GPAI Code of Practice was finalised 2 April 2025; implementing regulations have been adopted on the scientific panel, GPAI evaluations and fining procedure, and the AI regulatory sandbox. Refresh the European Commission's AI Act page (https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) for the current delegated- and implementing-act tracker.
 - **NIST AI Risk Management Framework 1.0** (January 2023). https://www.nist.gov/itl/ai-risk-management-framework
 - **NIST AI RMF Generative AI Profile — NIST AI 600-1** (July 2024). https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
 - **NIST AI RMF Playbook.** https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook
 - **ISO/IEC 42001:2023 — AI management system.** https://www.iso.org/standard/81230.html
 - **OECD AI Principles** (2019; revised 2024). https://oecd.ai/en/ai-principles
-- **White House — Blueprint for an AI Bill of Rights** (October 2022). https://www.whitehouse.gov/ostp/ai-bill-of-rights/ <!-- needs-research: confirm current status of the Blueprint and successor policy guidance after 2025 executive-branch changes; Executive Order 14110 has been revoked and successor policy should be verified before citing. -->
-- **Enterprise AI-vendor documentation.** <!-- needs-research: confirm current enterprise-terms, zero-data-retention posture, training-opt-out mechanics, DPA availability, and IP-indemnity text for each provider before quoting as canonical. -->
+- **White House — Blueprint for an AI Bill of Rights** (October 2022, OSTP). https://www.whitehouse.gov/ostp/ai-bill-of-rights/ A non-binding policy framework rather than a regulation or executive order. Executive Order 14110 (Biden, October 2023) was revoked on 20 January 2025 and replaced by Executive Order 14179, *Removing Barriers to American Leadership in Artificial Intelligence*, which directed a successor AI action plan; verify the current federal AI policy posture against the sitting administration's action plan before citing the Blueprint as live guidance.
+- **Enterprise AI-vendor documentation.** Enterprise terms, zero-data-retention posture, training-opt-out mechanics, DPA availability, and IP-indemnity text are revised on a rolling cadence by each provider; refresh the provider's trust or policies page before quoting a specific clause as canonical.
   - **Anthropic — Claude for Work / Claude Enterprise.** https://www.anthropic.com/claude-for-work and the Anthropic Trust Center https://trust.anthropic.com/
   - **OpenAI — ChatGPT Enterprise, Azure OpenAI.** https://openai.com/chatgpt/enterprise and https://openai.com/policies
   - **Microsoft Copilot for Microsoft 365 / Copilot Enterprise.** https://www.microsoft.com/en-us/microsoft-365/copilot
@@ -60,8 +60,8 @@ Primary statutes, regulations, model clauses, agency guidance, standard-setting 
   - **AWS Bedrock — Service Terms and Responsible AI.** https://aws.amazon.com/bedrock/
   - **GitHub Copilot — Business / Enterprise.** https://github.com/features/copilot
 - **US Copyright Office — Policy Statement, Works Containing Material Generated by Artificial Intelligence** (March 2023). 88 Fed. Reg. 16190. https://www.copyrightoffice.gov/ai/
-- **US Copyright Office — Report on Copyright and Artificial Intelligence** (serial publication, 2024–). https://www.copyright.gov/ai/ <!-- needs-research: confirm the current Report Parts (Digital Replicas, Copyrightability, Generative AI Training) status and successor parts. -->
-- ***Thaler v. Perlmutter***, 687 F. Supp. 3d 140 (D.D.C. 2023), aff'd No. 23-5233 (D.C. Cir. 2025) — human-authorship requirement for copyright, applied to purely-AI-generated outputs. <!-- needs-research: confirm the current appellate posture. -->
+- **US Copyright Office — Report on Copyright and Artificial Intelligence** (serial publication, 2024–). https://www.copyright.gov/ai/ Part 1 (Digital Replicas) published 31 July 2024; Part 2 (Copyrightability) published 29 January 2025; a pre-publication version of Part 3 (Generative AI Training) was released 9 May 2025.
+- ***Thaler v. Perlmutter***, 687 F. Supp. 3d 140 (D.D.C. 2023), aff'd, 130 F.4th 1039 (D.C. Cir. 2025) (unanimous panel, Millett, J.) — human-authorship requirement for copyright, applied to purely-AI-generated outputs; a petition for certiorari was filed in October 2025, so the appellate posture should be re-checked before quoting the case as finally resolved.
 
 ## Intellectual property — patents (chapter 04)
 
@@ -75,7 +75,7 @@ Primary statutes, regulations, model clauses, agency guidance, standard-setting 
 - **Leahy-Smith America Invents Act (AIA), Pub. L. 112-29** (16 September 2011; most provisions effective 16 March 2013). https://www.congress.gov/bill/112th-congress/house-bill/1249 Shifted US from first-to-invent to first-inventor-to-file.
 - **USPTO — Manual of Patent Examining Procedure (MPEP).** https://www.uspto.gov/web/offices/pac/mpep/
 - **USPTO — General Information.** https://www.uspto.gov/patents
-- **USPTO — Patent fees.** https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule <!-- needs-research: confirm current fee schedule and any small-entity / micro-entity fee discounts applicable. -->
+- **USPTO — Patent fees.** https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule Small entities qualify for a 60% discount and micro entities for an 80% discount on most patent fees (37 C.F.R. §§ 1.27–1.29); refresh the fee schedule itself before quoting a specific dollar figure, as the USPTO adjusts the schedule periodically (most recently effective 19 January 2025).
 - **Patent Cooperation Treaty (PCT).** Administered by the World Intellectual Property Organization (WIPO). https://www.wipo.int/pct/en/
 - **European Patent Convention (EPC)** and the **Unitary Patent system / Unified Patent Court (UPC)**. https://www.epo.org/
 - **Key subject-matter case law.**
@@ -101,7 +101,7 @@ Primary statutes, regulations, model clauses, agency guidance, standard-setting 
   - **§ 1125(c)** — dilution of famous marks under the Trademark Dilution Revision Act of 2006.
 - **USPTO — Trademark Manual of Examining Procedure (TMEP).** https://tmep.uspto.gov/
 - **USPTO — Trademark Electronic Search System (TESS).** https://www.uspto.gov/trademarks/search
-- **USPTO — Trademark fees.** https://www.uspto.gov/trademarks/fees-payment-information <!-- needs-research: confirm current fee schedule and any TEAS Standard vs. TEAS Plus differentials. -->
+- **USPTO — Trademark fees.** https://www.uspto.gov/trademarks/fees-payment-information Effective 18 January 2025 the USPTO retired the TEAS Plus / TEAS Standard two-tier structure and now uses a single base application fee per class under Sections 1 and 44, with per-class surcharges for custom identifications, insufficient information at filing, and identifications exceeding the character limit. Refresh the fee schedule before quoting dollar figures.
 - **Trademark Trial and Appeal Board (TTAB).** https://www.uspto.gov/trademarks/ttab
 - **Madrid Protocol.** International trademark registration administered by WIPO. https://www.wipo.int/madrid/en/
 - **European Union Intellectual Property Office (EUIPO).** EU trade mark (EUTM) and Registered Community Design. https://euipo.europa.eu/
@@ -163,7 +163,7 @@ Primary statutes, regulations, model clauses, agency guidance, standard-setting 
 - **OMB Memorandum M-23-16** — update to M-22-18 (June 9, 2023). https://www.whitehouse.gov/wp-content/uploads/2023/06/M-23-16-Update-to-M-22-18-Enhancing-Software-Security.pdf
 - **NIST — Secure Software Development Framework (SSDF), SP 800-218.** https://csrc.nist.gov/publications/detail/sp/800-218/final
 - **CISA — Securing the Software Supply Chain and SBOM resource page.** https://www.cisa.gov/sbom
-- **License-compliance tooling.** <!-- needs-research: confirm current product tiers, hosted-vs-self-hosted posture, SBOM-format support, and pricing before quoting as canonical in a selection memo. -->
+- **License-compliance tooling.** Product tiers, hosted-vs-self-hosted posture, SBOM-format support, and pricing are revised on a rolling cadence by each vendor; refresh the vendor's documentation before quoting as canonical in a selection memo.
   - **FOSSA.** https://fossa.com/
   - **Black Duck (Synopsys / Black Duck Software).** https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html
   - **Snyk Open Source and Snyk License Compliance.** https://snyk.io/
@@ -174,7 +174,7 @@ Primary statutes, regulations, model clauses, agency guidance, standard-setting 
 
 ## CLM — contract lifecycle management (chapter 07)
 
-<!-- needs-research: confirm current product tiers, native-vs-add-in editor posture, e-signature-vendor coupling, HRIS / Salesforce integration coverage, AI-feature set, and pricing before quoting as canonical in a selection memo. -->
+Product tiers, native-vs-add-in editor posture, e-signature-vendor coupling, HRIS / Salesforce integration coverage, AI-feature set, and pricing are revised on a rolling cadence across the CLM landscape; refresh the vendor's documentation before quoting as canonical in a selection memo.
 
 - **Ironclad.** https://ironcladapp.com/
 - **LinkSquares.** https://linksquares.com/
@@ -193,11 +193,11 @@ Primary statutes, regulations, model clauses, agency guidance, standard-setting 
 - **Legal-ops professional communities and benchmarks.**
   - **Corporate Legal Operations Consortium (CLOC).** https://cloc.org/
   - **Association of Corporate Counsel (ACC).** https://www.acc.com/
-  - <!-- needs-research: confirm current CLOC Core Competencies, ACC Chief Legal Officers Survey, and the ACC/EY Law Firm Hourly Rate Survey editions and specific figures before quoting as canonical. -->
+  - **ACC Law Department Management Benchmarking Report** (annual) and the **ACC Chief Legal Officers Survey** (annual, now in its 26th-plus year). https://www.acc.com/resource-library These — together with the **CLOC Core Competencies** — are the canonical benchmark sources for legal-operations headcount, cost-per-lawyer-hour, and discounted-rate practice; editions and specific figures are released annually, so refresh the current edition before quoting.
 
 ## In-house vs. outside-counsel references (chapter 08)
 
-<!-- needs-research: confirm current firm-level startup-practice coverage, deferred-fee arrangement terms, partner rate ranges, and panel-firm management vendors (Simple Legal, Mitratech TyMetrix, Brightflag, etc.) before quoting specific figures. -->
+Firm-level startup-practice coverage, deferred-fee arrangement terms, partner rate ranges, and panel-firm management vendors (SimpleLegal, Mitratech TyMetrix, Brightflag, and comparable e-billing / matter-management tools) are revised on a rolling cadence; refresh the firm's or vendor's own documentation before quoting specific figures.
 
 - **Big Law startup practices.**
   - **Cooley LLP.** https://www.cooley.com/
@@ -218,7 +218,7 @@ Primary statutes, regulations, model clauses, agency guidance, standard-setting 
 
 ## Deal-desk, playbook, and SaaS-contract market precedent (chapter 02)
 
-- **Bloom, Lee & Spencer / Vinson & Elkins / Perkins Coie / Fenwick public MSA templates** — several Big Law firms and academic clinics publish redacted or template MSAs that illustrate the drafting norms the playbook calibrates against. <!-- needs-research: locate currently-published template sets and confirm the version in reference. -->
+- **Big Law and academic-clinic public MSA templates** — several firms (e.g., Perkins Coie's startup-focused resource library, Fenwick & West's venture materials) and university entrepreneurship clinics publish redacted or template MSAs and order forms that illustrate drafting norms the playbook calibrates against. Locate the currently-published template set on each firm's or clinic's resources page before relying on a specific version.
 - **TechGC.** Peer-benchmarked legal-ops and playbook community. https://techgc.co/
 - **Bonterms.** Public reference set of common commercial contract clauses. https://bonterms.com/
 - **CommonPaper.** Open contract templates for enterprise software. https://commonpaper.com/
@@ -231,7 +231,7 @@ Primary statutes, regulations, model clauses, agency guidance, standard-setting 
 - **CAIQ (Cloud Security Alliance — Consensus Assessments Initiative Questionnaire).** https://cloudsecurityalliance.org/research/caiq/
 - **CSA STAR Registry.** https://cloudsecurityalliance.org/star/
 - **TPRM (Third-Party Risk Management) frameworks.** ISO/IEC 27036 (information security for supplier relationships); NIST SP 800-161r1 (Cybersecurity Supply Chain Risk Management).
-- **Vendor risk-management platforms** — OneTrust, Vanta, Drata, Secureframe, Prevalent, Whistic. <!-- needs-research: confirm current product coverage and tiers before quoting as canonical. -->
+- **Vendor risk-management platforms** — OneTrust, Vanta, Drata, Secureframe, Prevalent, Whistic. Product coverage and tiers are revised on a rolling cadence by each vendor; refresh the vendor's documentation before quoting as canonical.
 
 ## State auto-renewal and consumer-contract statutes (chapter 02, chapter 07)
 
